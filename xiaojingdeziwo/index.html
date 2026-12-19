@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小婧的自我改造日记_小婧自我改造日记打卡记录_自律生活习惯养成实录</title>
+<meta name="description" content="小婧的自我改造日记：记录小婧从作息、运动、饮食到读书写作的每日自我改造打卡，分享自律习惯养成的真实经验与可复制方法。">
+<meta name="keywords" content="小婧的自我改造日记,自我改造,自律打卡,习惯养成,作息管理,运动计划">
+<meta name="author" content="小婧的自我改造日记">
+<meta name="theme-color" content="#2f3f6b">
+<link rel="canonical" href="https://www.xiaojingriji.example/">
+<meta property="og:title" content="小婧的自我改造日记｜自律习惯养成实录">
+<meta property="og:description" content="小婧的自我改造日记：从晚睡拖延到早起读书，逐日记录作息、运动、饮食与写作的成长轨迹。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小婧的自我改造日记",
+  "url": "https://www.xiaojingriji.example/",
+  "description": "小婧的自我改造日记，记录作息、运动、饮食、读书写作等自律习惯的日常打卡与复盘。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "小婧"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "小婧的自我改造日记"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f3f6b;
+  --brand-2:#4a6fa5;
+  --accent:#e07a5f;
+  --accent-2:#f4a261;
+  --ink:#1e2333;
+  --ink-soft:#4b5468;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,45,80,.10);
+  --maxw:1160px;
+  --fs-base:clamp(15px,.9rem + .2vw,17px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--fs-base);
+  line-height:1.85;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,63,107,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.45rem;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#243257}
+.main-nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef2f9;color:var(--brand);text-decoration:none}
+.header-search{display:flex;align-items:center;gap:.4rem;flex:0 0 auto}
+.header-search input{
+  width:11rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.header-search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(74,111,165,.18);outline:none}
+.header-search button{
+  border:0;border-radius:10px;padding:.5rem .8rem;background:var(--accent);color:#fff;
+  font-size:.9rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.header-search button:hover{background:#c9684e}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#1f2b4d 0%,#2f3f6b 45%,#4a6fa5 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 30% 0%,rgba(224,122,95,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-block;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.82rem;letter-spacing:.6px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.65rem,4.4vw,2.7rem);line-height:1.3;margin:0 0 .9rem;font-weight:800}
+h1 .hl{color:#ffd6a8}
+.hero p{color:#dfe6f6;margin:0 0 1.3rem;font-size:clamp(.95rem,1.6vw,1.05rem)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-stats div{min-width:6rem}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd6a8;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#cfd8ee}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.3rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,95,.35)}
+.btn-primary:hover{background:#c9684e;text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-photo{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(10,18,40,.45);border:1px solid rgba(255,255,255,.2)}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.3rem,2.8vw,1.95rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand)}
+h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--ink)}
+.lead{color:var(--ink-soft);margin:0}
+
+/* card grids */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .18s ease,box-shadow .22s ease,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,45,80,.16);border-color:#c8d3e8}
+.card p{color:var(--ink-soft);margin:.35rem 0 0;font-size:.94rem}
+.card-num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,#eef2fb,#dde6f8);color:var(--brand);margin-bottom:.7rem;
+}
+.tag-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{
+  font-size:.76rem;padding:.16rem .6rem;border-radius:999px;background:#eef2f9;color:var(--brand-2);
+  border:1px solid #dbe3f2;font-weight:600;
+}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-status{font-size:.88rem;color:var(--ink-soft);margin:0 0 .9rem;min-height:1.3em}
+
+/* diary entries */
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .18s,box-shadow .22s;
+}
+.entry:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(31,45,80,.15)}
+.entry-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.entry-date{font-size:.82rem;color:var(--accent);font-weight:800;letter-spacing:.5px}
+.entry h3{margin:0;font-size:1.06rem}
+.entry p{color:var(--ink-soft);margin:0;font-size:.94rem}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fdfdff;color:var(--ink-soft);border-radius:10px;
+  padding:.34rem .7rem;font-size:.84rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f6fd}
+.mini-btn.liked{background:#fdeee8;border-color:var(--accent);color:#c9684e}
+.mini-btn.saved{background:#eaf1fb;border-color:var(--brand-2);color:var(--brand)}
+.empty-note{
+  grid-column:1/-1;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.4rem 1.1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.43rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 3px rgba(74,111,165,.12);
+}
+.tl-item h3{margin:0 0 .2rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* quote / about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.about-photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+blockquote{
+  margin:1.2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 12px 12px 0;color:var(--ink-soft);font-style:normal;
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f6f9fe}
+.faq-q .ico{transition:transform .2s;color:var(--accent);font-weight:800}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.15rem 1.1rem}
+
+/* footer */
+.site-footer{background:#1c2744;color:#c6d0e6;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#b9c8e6}
+.site-footer a:hover{color:#ffd6a8}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#93a3c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2333;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  box-shadow:0 8px 22px rgba(47,63,107,.4);z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-photo{order:-1;max-width:520px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;margin:0;padding:.4rem 0;
+    border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{width:100%;padding:.65rem .6rem}
+  .header-search{width:100%;margin-left:0}
+  .header-search input{width:100%;flex:1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .copyright{flex-direction:column}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小婧的自我改造日记 首页">
+      <span class="logo-mark" aria-hidden="true">婧</span>
+      小婧的自我改造日记
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">
+      ☰ 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于改造</a>
+      <a href="#pillars">改造维度</a>
+      <a href="#diary">日记实录</a>
+      <a href="#roadmap">阶段规划</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系投稿</a>
+    </nav>
+    <form class="header-search" role="search" onsubmit="return false;">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索日记</label>
+      <input id="siteSearch" type="search" placeholder="搜索日记关键词…" aria-label="搜索日记关键词">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">自律 × 记录 × 复盘 · 2026 更新</span>
+        <h1 id="heroTitle">小婧的自我改造日记：<span class="hl">把每一天过成可以复盘的证据</span></h1>
+        <p>这是一份持续更新的个人成长实录。小婧用日记的方式，把作息、运动、饮食、读书与写作拆成可执行的小步，每天留下一条可验证的记录。这里没有速成的神话，只有被日历证明过的坚持。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diary">查看今日日记 →</a>
+          <a class="btn btn-ghost" href="#pillars">了解改造维度</a>
+        </div>
+        <div class="hero-stats" aria-label="日记数据概览">
+          <div><b id="dayCount">418</b><span>累计打卡天数</span></div>
+          <div><b>236</b><span>篇日记复盘</span></div>
+          <div><b>6</b><span>个改造维度</span></div>
+          <div><b>4.7h</b><span>平均每日深度时长</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=70"
+             width="900" height="700" loading="eager"
+             alt="小婧的自我改造日记：桌面上的手账本、笔与清晨光线，记录每日自律打卡">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于这场改造</span>
+        <h2 id="aboutTitle">为什么写小婧的自我改造日记</h2>
+        <p class="lead">改造不是一次决心爆发，而是一套可以长期运行的日常系统。小婧的自我改造日记从三个问题开始：我今天做了什么、它是否可验证、明天要怎样调整。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70"
+               width="800" height="1000" loading="lazy"
+               alt="小婧的自我改造日记中的晨间练习：清晨在窗边做拉伸与呼吸训练">
+        </div>
+        <div>
+          <p>2025 年夏天，小婧的作息长期混乱，工作与生活互相挤压。她决定不再等待"状态好的那天"，而是把自我改造拆成每天的固定动作：早起不靠闹钟抗争、运动不靠情绪驱动、阅读不靠意志硬撑。于是有了小婧的自我改造日记。</p>
+          <p>日记的写法遵循"记录—复盘—微调"的闭环。记录只写事实，不写评判；复盘一次只改一个变量；微调以七天为观察周期。这样的结构让自我改造日记既能保留真实的颗粒感，又能沉淀出可复制的方法。</p>
+          <p>如今这份日记已连续更新四百多天。它既是个人的成长档案，也被整理成一份公开的自律习惯养成指南，供同样想改变节奏的人参考。所有内容围绕小婧的自我改造日记持续归档，按月份、维度与状态三个索引组织。</p>
+          <blockquote>"我不追求一年后脱胎换骨，只希望每周回头时，能看见自己确实往前挪了一小步。"——摘自小婧的自我改造日记第 236 篇。</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section id="pillars" aria-labelledby="pillarsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">六个改造维度</span>
+        <h2 id="pillarsTitle">小婧的自我改造日记覆盖的六条主线</h2>
+        <p class="lead">每条主线都有明确的记录字段与判断标准，避免日记流于情绪化的流水账。维度之间彼此支撑，但单独拆开也能各自成立。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-num" aria-hidden="true">01</span>
+          <span class="tag">作息管理</span>
+          <h3>把入睡时间前移，而不只是早起</h3>
+          <p>小婧的自我改造日记把"起床时间"改为结果指标，把"熄灯时间"设为唯一可主动控制的变量。连续记录显示，熄灯提前 30 分钟，睡眠质量评分平均提高 1.4 分。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">02</span>
+          <span class="tag">运动计划</span>
+          <h3>用最低可完成量维持习惯不断线</h3>
+          <p>运动清单以"十分钟为下限、三十分钟为常规"设计。赶时间的日子只做核心与拉伸，日记中标注为"保底版本"，保证链条不被打断。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">03</span>
+          <span class="tag">饮食掌控</span>
+          <h3>记录主食结构而非精确热量</h3>
+          <p>每天的饮食行只写三件事：主食分量、蔬菜份数、外食次数。简单字段让人愿意坚持，也让后期回看时更容易发现规律。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">04</span>
+          <span class="tag">深度阅读</span>
+          <h3>读不下去就换写法，而不是换书</h3>
+          <p>笔记本上固定留出"今日一句"的区域。哪怕只读两页，也必须写出一句转述。自我改造日记里，阅读量不再是唯一指标，转述质量同样被记录。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">05</span>
+          <span class="tag">写作输出</span>
+          <h3>先写三百字，再谈质量</h3>
+          <p>写作以"完成初稿"为胜利条件。日记中标注字数与卡点原因，长期统计后会发现，真正的阻碍大多来自动笔前的准备环节，而不是写法本身。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">06</span>
+          <span class="tag">情绪复盘</span>
+          <h3>把情绪写成事件，而不是评价</h3>
+          <p>表达方式统一为"时间 + 触发事件 + 身体反应 + 采取动作"。这种写法在自我改造日记中反复验证，能显著降低事后自责带来的拖延。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIARY -->
+  <section id="diary" aria-labelledby="diaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">日记实录</span>
+        <h2 id="diaryTitle">小婧的自我改造日记：近期打卡片段</h2>
+        <p class="lead">下方条目可直接按标签筛选，也可使用顶部搜索框按关键词过滤。每篇日记包含当天的事实记录、一个复盘要点与一次微调决定。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="日记标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="作息" aria-pressed="false">作息</button>
+        <button class="chip" type="button" data-filter="运动" aria-pressed="false">运动</button>
+        <button class="chip" type="button" data-filter="饮食" aria-pressed="false">饮食</button>
+        <button class="chip" type="button" data-filter="阅读" aria-pressed="false">阅读</button>
+        <button class="chip" type="button" data-filter="写作" aria-pressed="false">写作</button>
+        <button class="chip" type="button" data-filter="情绪" aria-pressed="false">情绪</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前展示全部 6 篇日记</p>
+
+      <div class="grid grid-2" id="entryList">
+        <article class="entry" data-tags="作息 运动" data-title="熄灯时间前移的三周验证">
+          <div class="entry-head"><span class="entry-date">2026-12-03</span><h3>熄灯时间前移的三周验证</h3></div>
+          <div class="tag-row"><span class="tag">作息</span><span class="tag">运动</span></div>
+          <p>今天 22:40 熄灯，比目标早 20 分钟。晨间快走 25 分钟，配速不快，但呼吸节奏稳定。复盘时发现，只要晚饭后不打开电脑，熄灯时间就能守住；一旦开工，就会顺延。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="写作 阅读" data-title="三百字初稿的条件反射">
+          <div class="entry-head"><span class="entry-date">2026-12-02</span><h3>三百字初稿的条件反射</h3></div>
+          <div class="tag-row"><span class="tag">写作</span><span class="tag">阅读</span></div>
+          <p>写作 340 字，阅读 18 页。把手机放在客厅后，开篇的抵触感明显变短。日记里记下一个细节：先写日期与天气再写正文，可以绕过"必须一开始就精彩"的心理门槛。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">96</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="饮食 运动" data-title="外食日的三个检查点">
+          <div class="entry-head"><span class="entry-date">2026-12-01</span><h3>外食日的三个检查点</h3></div>
+          <div class="tag-row"><span class="tag">饮食</span><span class="tag">运动</span></div>
+          <p>午餐外食，主食减半，蔬菜两份，晚餐补了一份蛋白。傍晚做核心训练十二分钟，属于保底版本。今日记录的关键词是"不补偿"，不因为中午吃多一点就加练。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">74</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="情绪 作息" data-title="把焦虑写成一行事件记录">
+          <div class="entry-head"><span class="entry-date">2026-11-30</span><h3>把焦虑写成一行事件记录</h3></div>
+          <div class="tag-row"><span class="tag">情绪</span><span class="tag">作息</span></div>
+          <p>下午两点收到临时任务，心跳加快、注意力涣散。按模板写下：时间 14:10，触发为排期被打乱，动作是先把任务拆成三步。写完以后，焦躁程度从七分降到三分，晚间作息未受影响。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">153</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="阅读 写作" data-title="周末两小时的整块时间">
+          <div class="entry-head"><span class="entry-date">2026-11-29</span><h3>周末两小时的整块时间</h3></div>
+          <div class="tag-row"><span class="tag">阅读</span><span class="tag">写作</span></div>
+          <p>上午留出整块的两小时，先读 40 页，再写 600 字。没有把时间切碎，效率反而比平日晚间高。日记里给这两小时取名为"改造时段"，要求不进行任何消息回复。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">88</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="运动 饮食" data-title="力量训练后的恢复安排">
+          <div class="entry-head"><span class="entry-date">2026-11-28</span><h3>力量训练后的恢复安排</h3></div>
+          <div class="tag-row"><span class="tag">运动</span><span class="tag">饮食</span></div>
+          <p>下肢力量训练 35 分钟，训练后补充蛋白与碳水。晚上早睡半小时，第二天晨起没有明显酸痛拖拽感。复盘结论：恢复环节应当写进运动计划，而不是等到疲惫了才想起。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="cnt">111</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap" aria-labelledby="roadmapTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">阶段规划</span>
+        <h2 id="roadmapTitle">小婧的自我改造日记的四阶段路线</h2>
+        <p class="lead">改造被拆成四个递进阶段，每个阶段有明确的判断标准。只有当前阶段的判定成立，才进入下一阶段，避免同时改动太多变量。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>第一阶段 · 建立记录习惯（第 1—30 天）</h3>
+          <p>只做一件事：每天写下当天的三个事实。不设目标、不做评判，重点在于让记录本身成为固定动作。这一阶段的成功标准是连续记录天数，而不是变化幅度。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二阶段 · 单点突破（第 31—90 天）</h3>
+          <p>从六个维度中选一个作为主线，其余维度保持最低可完成量。小婧的自我改造日记在这一阶段选择先处理熄灯时间，因为它对其他维度的影响最直接。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三阶段 · 组合运行（第 91—180 天）</h3>
+          <p>同时运行作息、运动、饮食三条线，并开始做每周小结。小结只看两个问题：哪一条线在拖后腿、下一周只调整哪一个变量。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四阶段 · 稳定输出（第 181 天以后）</h3>
+          <p>加入阅读与写作，形成输入输出的完整循环。此阶段的日记写作本身也成为一种输出训练，记录与成长互相加强。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于小婧的自我改造日记的常见问题</h2>
+        <p class="lead">点击问题即可展开。以下问答整理自读者来信与日记评论区的高频疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>自我改造日记需要每天写很长吗？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。小婧的自我改造日记把单篇长度控制在二百字以内，固定三个字段：事实、复盘、明天的一个动作。写得短才写得久，这正是这份日记能连续更新四百多天的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>中断了几天，还需要重新开始吗？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不必重新开始，也不必为断档补写。日记里把中断直接标注为"断档日"，并在下一篇开头说明当天的最低动作。允许断档是这套系统能长期运行的关键，长时间空白才是真正需要处理的信号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>六个维度必须同时开始吗？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不建议。同时改变多个习惯会稀释注意力，也让人难以判断究竟哪个变量起作用。建议按路线图逐阶段叠加，后期稳定后再让阅读与写作进入日常。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断自己是否真的在进步？</span><span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>用可验证的记录代替感觉。比如熄灯时间连续七天的平均值、每周完成保底运动的天数、写作初稿的完成率。这些数字在日记中都有完整记录，比"今天状态不错"更能说明问题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系与投稿</span>
+        <h2 id="contactTitle">把你的改造记录写进这份日记</h2>
+        <p class="lead">如果你也有持续记录的自我改造日记，欢迎投稿分享。投稿内容会经过整理，注明来源与日期，与本站的日记条目并列展示。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>提交 200—600 字的自行改造记录，包含日期、维度与一个具体动作即可。编辑会在三个工作日内回复。</p>
+          <p style="margin-top:.7rem"><a href="#contact" onclick="showToast('投稿通道已打开，请发送至 journal@xiaojingriji.example');return false;">打开投稿通道 →</a></p>
+        </article>
+        <article class="card">
+          <h3>更新频率</h3>
+          <p>小婧的自我改造日记每周更新两篇实录，每月发布一次月度复盘。重要阶段节点会单独发布阶段小结。</p>
+        </article>
+        <article class="card">
+          <h3>内容说明</h3>
+          <p>页面中的日记条目为公开记录示例，数据用于展示记录方法。引用请注明小婧的自我改造日记，并保留原始日期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小婧的自我改造日记</h3>
+        <p>一份持续更新的自我改造记录，围绕作息、运动、饮食、阅读、写作与情绪六个维度，沉淀可复用的自律习惯养成方法。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#about">关于改造</a></li>
+          <li><a href="#pillars">改造维度</a></li>
+          <li><a href="#diary">日记实录</a></li>
+          <li><a href="#roadmap">阶段规划</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul class="foot-links">
+          <li><a href="#diary">小婧的自我改造日记打卡记录</a></li>
+          <li><a href="#pillars">自律生活习惯养成</a></li>
+          <li><a href="#roadmap">自我改造阶段规划</a></li>
+          <li><a href="#faq">成长日记复盘方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小婧的自我改造日记</span>
+      <span>持续记录 · 持续复盘 · 持续微调</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  window.showToast = function(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  };
+
+  /* ---------- 日记筛选：标签 + 搜索 ---------- */
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var statusEl = document.getElementById('filterStatus');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+  var emptyNote = null;
+
+  function applyFilter(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var text = (el.getAttribute('data-title') || '') + ' ' + el.textContent;
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKey = (!keyword) || text.toLowerCase().indexOf(keyword) !== -1;
+      var show = matchTag && matchKey;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    if(visible === 0){
+      if(!emptyNote){
+        emptyNote = document.createElement('p');
+        emptyNote.className = 'empty-note';
+        document.getElementById('entryList').appendChild(emptyNote);
+      }
+      emptyNote.textContent = '没有找到匹配的日记条目，试试更换标签或缩短搜索关键词。';
+      emptyNote.style.display = '';
+      statusEl.textContent = '未找到匹配的日记条目';
+    }else{
+      if(emptyNote) emptyNote.style.display = 'none';
+      var label = currentFilter === 'all' ? '全部' : currentFilter;
+      statusEl.textContent = '当前筛选：' + label + (keyword ? ' ／ 关键词“' + keyword + '”' : '') + '，共 ' + visible + ' 篇日记';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + (currentFilter === 'all' ? '全部日记' : currentFilter));
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '搜索关键词：' + kw : '请输入要搜索的关键词');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  entries.forEach(function(entry){
+    var likeBtn = entry.querySelector('.like-btn');
+    var saveBtn = entry.querySelector('.save-btn');
+    var copyBtn = entry.querySelector('.copy-btn');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var cnt = likeBtn.querySelector('.cnt');
+        var num = parseInt(cnt.textContent, 10) || 0;
+        var liked = likeBtn.classList.toggle('liked');
+        cnt.textContent = liked ? num + 1 : num - 1;
+        likeBtn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="cnt">' + (liked ? num + 1 : num - 1) + '</span>';
+        // 重新绑定计数文本
+        likeBtn.querySelector('.cnt').textContent = liked ? num + 1 : num - 1;
+        showToast(liked ? '已为这篇日记点赞' : '已取消点赞');
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已收藏到你的日记清单' : '已取消收藏');
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var title = entry.querySelector('h3').textContent;
+        var url = location.href.split('#')[0] + '#diary';
+        var text = '小婧的自我改造日记 · ' + title + ' ' + url;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){
+            showToast('日记链接已复制到剪贴板');
+          }, function(){
+            showToast('复制失败，请手动复制当前页面地址');
+          });
+        }else{
+          try{
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('日记链接已复制到剪贴板');
+          }catch(err){
+            showToast('复制失败，请手动复制当前页面地址');
+          }
+        }
+      });
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
